@@ -3,7 +3,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=2196F3&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Bingss+%F0%9F%91%8B;Informatics+Student;Pretty+Girl;Gym+Girl;Always+Learning+New+Things" alt="Typing SVG" />
 </div>
 
-![Dien](img/image1.png)
+![Dien](image1.png)
 
 ### About Me
 
