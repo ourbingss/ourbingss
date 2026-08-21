@@ -1,6 +1,5 @@
-
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=ffffff&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Bingss+%F0%9F%91%8B;Informatics+Student;Pretty+Girl;Gym+Girl;Always+Learning+New+Things" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1200&color=ffffff&center=true&vCenter=true&width=500&lines=Hi%2C+I'm+Bingss+%F0%9F%91%8B;Informatics+Student;Pretty+Girl;Always+Learning+New+Things" alt="Typing SVG" />
 </div>
 
 ![Dien](image1.png)
@@ -19,11 +18,6 @@ Saya adalah mahasiswi Informatika yang sedang memulai perjalanan di dunia pemrog
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ourbingss&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ourbingss&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+### New Project Coming Soon
 
 ---
